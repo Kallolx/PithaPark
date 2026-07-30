@@ -1,0 +1,6 @@
+{
+  "name": "মিষ্টিঘর - ঐতিহ্যবাহী মিষ্টি ও নাস্তা",
+  "description": "ঐতিহ্যবাহী নিখাদ স্বাদের মিষ্টি, মিষ্টি দই, উপহার বক্স ও নাস্তার প্রিমিয়াম ই-কমার্স শপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
